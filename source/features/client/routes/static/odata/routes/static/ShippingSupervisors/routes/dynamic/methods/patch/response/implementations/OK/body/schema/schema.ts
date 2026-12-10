@@ -1,0 +1,21 @@
+import {type} from "arktype";
+export const schema = type({
+	"Archived": type(`boolean`),
+	"CellPhone": type.or(type(`string`), type(`null`)),
+	"ClientApiId": type(`number`),
+	"Company": type.or(type(`string`), type(`null`)),
+	"CompanyBranch": type.or(type(`string`), type(`null`)),
+	"ContractorId": type(`number`),
+	"CountryCode": type.or(type(`string`), type(`null`)),
+	"Email": type.or(type(`string`), type(`null`)),
+	"EmployeeId": type.or(type(`number`), type(`null`)),
+	"Fax": type.or(type(`string`), type(`null`)),
+	"FirstName": type.or(type(`string`), type(`null`)),
+	"FullAddress": type.or(type(`string`), type(`null`)),
+	"Id": type(`number`),
+	"Initials": type.or(type(`string`), type(`null`)),
+	"LastName": type.or(type(`string`), type(`null`)),
+	"OfficePhone": type.or(type(`string`), type(`null`)),
+	"RememberFilters": type.or(type(`boolean`), type(`null`)),
+	"UserName": type.or(type(`string`), type(`null`)),
+});
