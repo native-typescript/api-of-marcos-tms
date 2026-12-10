@@ -1,1 +1,1 @@
-export type * as apiOfMarcosTms_ from "./index.ts";
+export * as apiOfMarcosTms_ from "./index.ts";

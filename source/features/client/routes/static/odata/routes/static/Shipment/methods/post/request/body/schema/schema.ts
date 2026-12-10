@@ -1,0 +1,22 @@
+import {type} from "arktype";
+export const schema = type({
+	"ADR?": type.or(type(`number`), type(`null`)),
+	"Canceled?": type.or(type(`boolean`), type(`null`)),
+	"ClientOrderId?": type.or(type(`number`), type(`null`)),
+	"ClientReference?": type.or(type(`string`), type(`null`)),
+	"CreationDate?": type.or(type(`string`), type(`null`)),
+	"CustomerNotes?": type.or(type(`string`), type(`null`)),
+	"CustomerReference?": type.or(type(`string`), type(`null`)),
+	"DeliveryDate?": type.or(type(`string`), type(`null`)),
+	"Id?": type(`number`),
+	"IdKind?": type.or(type(`number`), type(`null`)),
+	"LoadWeight?": type.or(type(`number`), type(`null`)),
+	"Number?": type.or(type(`string`), type(`null`)),
+	"OrderingPartyAddressId?": type.or(type(`number`), type(`null`)),
+	"OrderingPartyId?": type.or(type(`number`), type(`null`)),
+	"PickupDate?": type.or(type(`string`), type(`null`)),
+	"Road?": type.or(type(`string`), type(`null`)),
+	"State?": type.or(type(`number`), type(`null`)),
+	"TransportNotes?": type.or(type(`string`), type(`null`)),
+	"TransportNumbers?": type.or(type(`string`), type(`null`)),
+});

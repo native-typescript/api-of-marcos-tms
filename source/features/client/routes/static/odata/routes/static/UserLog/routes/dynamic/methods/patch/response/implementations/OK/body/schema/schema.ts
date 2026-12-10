@@ -1,0 +1,20 @@
+import {type} from "arktype";
+export const schema = type({
+	"ClientCode": type.or(type(`string`), type(`null`)),
+	"ClientName": type.or(type(`string`), type(`null`)),
+	"FirstName": type.or(type(`string`), type(`null`)),
+	"Id": type(`number`),
+	"Ip": type.or(type(`string`), type(`null`)),
+	"LastActivity": type.or(type(`string`), type(`null`)),
+	"LastName": type.or(type(`string`), type(`null`)),
+	"LoginDate": type.or(type(`string`), type(`null`)),
+	"LogoutDate": type.or(type(`string`), type(`null`)),
+	"Mac": type.or(type(`string`), type(`null`)),
+	"ProgramId": type.or(type(`number`), type(`null`)),
+	"Resolution": type.or(type(`string`), type(`null`)),
+	"SessionId": type.or(type(`string`), type(`null`)),
+	"UserAgent": type.or(type(`string`), type(`null`)),
+	"UserId": type(`number`),
+	"UserName": type.or(type(`string`), type(`null`)),
+	"WorkstationName": type.or(type(`string`), type(`null`)),
+});

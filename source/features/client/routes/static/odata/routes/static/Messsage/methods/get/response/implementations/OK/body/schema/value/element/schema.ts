@@ -1,0 +1,30 @@
+import {type} from "arktype";
+export const schema = type({
+	"DateOfCreated": type.or(type(`string`), type(`null`)),
+	"DateOfRead": type.or(type(`string`), type(`null`)),
+	"DeadlineForReadOfDate": type.or(type(`string`), type(`null`)),
+	"DeliveryDate": type.or(type(`string`), type(`null`)),
+	"Dispatcher": type.or(type(`string`), type(`null`)),
+	"Driver": type.or(type(`string`), type(`null`)),
+	"GEOPOSITION": type.or(
+		type({
+			"Latitude": type.or(type(`number`), type(`null`)),
+			"Longitude": type.or(type(`number`), type(`null`)),
+		}),
+		type(`null`),
+	),
+	"Id": type(`number`),
+	"IdVehicle": type.or(type(`number`), type(`null`)),
+	"Kind": type.or(type(`number`), type(`null`)),
+	"OrderId": type.or(type(`number`), type(`null`)),
+	"Origin": type.or(type(`string`), type(`null`)),
+	"Priority": type(`boolean`),
+	"State": type.or(type(`number`), type(`null`)),
+	"TelemetryFromVehicle": type(`boolean`),
+	"TelemetryId": type.or(type(`number`), type(`null`)),
+	"Text": type.or(type(`string`), type(`null`)),
+	"TransportId": type(`number`),
+	"TransportNumber": type.or(type(`string`), type(`null`)),
+	"User": type.or(type(`string`), type(`null`)),
+	"Vehicle": type.or(type(`string`), type(`null`)),
+});

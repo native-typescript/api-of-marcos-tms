@@ -1,0 +1,20 @@
+import {type} from "arktype";
+export const schema = type({
+	"ApiVersionNumber": type.or(type(`string`), type(`null`)),
+	"Archive": type(`boolean`),
+	"ContractorId": type.or(type(`number`), type(`null`)),
+	"DaemonsStates": type(`number`),
+	"DaemonsVersions": type.or(type(`string`), type(`null`)),
+	"DatabaseChangeable": type(`boolean`),
+	"Demo": type(`boolean`),
+	"Id": type(`number`),
+	"IniGenerationDate": type.or(type(`string`), type(`null`)),
+	"LastConnectionDate": type.or(type(`string`), type(`null`)),
+	"Number": type.or(type(`number`), type(`null`)),
+	"Updatable": type.or(type(`boolean`), type(`null`)),
+	"UpdatesEndDate": type.or(type(`string`), type(`null`)),
+	"Users": type.or(type(`string`), type(`null`)),
+	"VersionNumber": type.or(type(`string`), type(`null`)),
+	"VersionNumberRequired": type.or(type(`string`), type(`null`)),
+	"VersionNumberTarget": type.or(type(`string`), type(`null`)),
+});

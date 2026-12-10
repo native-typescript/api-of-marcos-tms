@@ -1,0 +1,23 @@
+import {type} from "arktype";
+export const schema = type({
+	"Adr?": type(`boolean`),
+	"CargoKm?": type(`number`),
+	"CargoTime?": type(`number`),
+	"DepartureKm?": type(`number`),
+	"DepartureTime?": type(`number`),
+	"Description?": type.or(type(`string`), type(`null`)),
+	"EmptyKm?": type(`number`),
+	"EmptySection?": type(`boolean`),
+	"EmptyTime?": type(`number`),
+	"EurExchangeRate?": type(`number`),
+	"FerryKm?": type(`number`),
+	"FerryTime?": type(`number`),
+	"Id?": type(`number`),
+	"Km?": type(`number`),
+	"Name?": type.or(type(`string`), type(`null`)),
+	"OrderId?": type(`number`),
+	"Polyline?": type.or(type(`string`), type(`null`)),
+	"RouteTime?": type(`number`),
+	"TollCosts?": type(`number`),
+	"TollKm?": type(`number`),
+});
