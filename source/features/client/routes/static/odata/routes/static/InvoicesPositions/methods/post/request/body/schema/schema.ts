@@ -1,0 +1,22 @@
+import {type} from "arktype";
+export const schema = type({
+	"Amount?": type(`number`),
+	"AmountGross?": type.or(type(`number`), type(`null`)),
+	"AmountGrossPLN?": type.or(type(`number`), type(`null`)),
+	"AmountNet?": type.or(type(`number`), type(`null`)),
+	"AmountNetPLN?": type.or(type(`number`), type(`null`)),
+	"Currency?": type.or(type(`string`), type(`null`)),
+	"DateOfCreated?": type.or(type(`string`), type(`null`)),
+	"Description?": type.or(type(`string`), type(`null`)),
+	"Exchange?": type(`number`),
+	"ExchangeEur?": type(`number`),
+	"Id?": type(`number`),
+	"IdCurrency?": type(`number`),
+	"IdInvoice?": type.or(type(`number`), type(`null`)),
+	"IdVatRate?": type.or(type(`number`), type(`null`)),
+	"Kind?": type.or(type(`string`), type(`null`)),
+	"Name?": type.or(type(`string`), type(`null`)),
+	"Price?": type(`number`),
+	"TransportId?": type.or(type(`number`), type(`null`)),
+	"VatRate?": type.or(type(`number`), type(`null`)),
+});

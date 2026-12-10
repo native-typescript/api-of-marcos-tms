@@ -1,0 +1,20 @@
+import {type} from "arktype";
+export const schema = type({
+	"ActionState": type.or(type(`number`), type(`null`)),
+	"ActionType": type.or(type(`number`), type(`null`)),
+	"ClientNumber": type(`number`),
+	"CreationDate": type(`string`),
+	"DatabaseId": type.or(type(`number`), type(`null`)),
+	"Description": type.or(type(`string`), type(`null`)),
+	"Id": type(`number`),
+	"ImportDate": type.or(type(`string`), type(`null`)),
+	"InformationName": type.or(type(`string`), type(`null`)),
+	"InstanceName": type.or(type(`string`), type(`null`)),
+	"Occurrences": type(`number`),
+	"ProgramId": type.or(type(`number`), type(`null`)),
+	"ProgramName": type.or(type(`string`), type(`null`)),
+	"TmsVersion": type.or(type(`string`), type(`null`)),
+	"Type": type(`number`),
+	"User": type.or(type(`string`), type(`null`)),
+	"Version": type.or(type(`string`), type(`null`)),
+});
